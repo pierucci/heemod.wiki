@@ -5,5 +5,5 @@
   * Only export functions needed by the user. For simplicity of use keep the number of exported functions as low as possible. Consider using generics.
   * Use S3 generics. Avoid S4.
   * Use Hadley Wickham [style guide](http://adv-r.had.co.nz/Style.html).
-  * Use [snake case](https://en.wikipedia.org/wiki/Snake_case) variable naming.
+  * Use [snake_case](https://en.wikipedia.org/wiki/Snake_case) variable naming.
  
