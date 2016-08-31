@@ -2,7 +2,7 @@
 
 In practice, if you want to fix a bug or add a feature:
 
-  * If you don't have write access to the repository do a [[pull request|Pull requests]].
+  * If you don't have write access to the repository, do a [[pull request|Pull requests]].
 
 If you have write access:
 
