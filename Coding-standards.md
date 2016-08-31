@@ -1,5 +1,3 @@
-# Coding standards for `heemod`
-
   * Try to divide the code in meaningful functions, write [bricks not monoliths](http://www.burns-stat.com/bricks-not-monoliths/).
   * Write tests for all the features you add with the [`testthat` package](http://r-pkgs.had.co.nz/tests.html).
   * Test the package with `R CMD check --as-cran`.
