@@ -8,5 +8,5 @@ If you have write access:
 
   * Create an issue on the topic on Github.
   * Create a `feature` or `bugfix` branch with `git-flow`.
-  * Call if `issue_*` where `*` is the ID of the issue you just created.
+  * Name it like the ID of the issue you just created (e.g. resulting in `feature/123` or `bugfix/101`).
   * Do your stuff.
