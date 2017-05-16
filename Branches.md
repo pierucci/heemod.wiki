@@ -1,6 +1,6 @@
 `heemod` branches follow the *git flow* branching model. Everything is explained [here](http://nvie.com/posts/a-successful-git-branching-model/). Consider using the `git-flow` extension, described [here](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/).
 
-In order to play nice with Github features the branches are not named like the original *git flow* description:
+In order to work with Github features the branches are not named like the original *git flow* description:
 
   * The development branch is called `master`.
   * The release branch is called `cran`.
